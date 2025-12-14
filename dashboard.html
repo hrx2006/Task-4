@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Secure Area</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="dashboard">
+            <h1>Secure Dashboard</h1>
+            
+            <div class="user-info">
+                <h2>Welcome, <span id="userName">User</span>!</h2>
+                <p class="welcome-message">You have successfully logged in to the secure area.</p>
+                <p>Username: <strong id="userUsername">username</strong></p>
+            </div>
+            
+            <button id="logoutBtn" class="logout-btn">Logout</button>
+            
+            <div class="content-section">
+                <h3>Secure Content</h3>
+                <p>This is a protected area that only authenticated users can access.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
